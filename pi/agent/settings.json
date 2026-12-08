@@ -6,7 +6,6 @@
   "defaultThinkingLevel": "high",
   "hideThinkingBlock": true,
   "shellPath": "/bin/zsh",
-  "shellCommandPrefix": "setopt aliases\nsource ~/.zshrc",
   "images": {
     "autoResize": true
   },
