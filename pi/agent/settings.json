@@ -25,7 +25,6 @@
     "mistral/mistral-large-4",
     "xai/grok-4.7",
     "opencode/deepseek-v4.1-flash-free",
-    "opencode/glm-5.3-flash-free",
     "openrouter/typesafe/jev-router"
   ],
   "packages": [
